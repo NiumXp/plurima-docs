@@ -1,6 +1,6 @@
 # Plugins
 
-Plugins are extensions that add new functionality to Plurima. They are injected at runtime and can provide custom views, themes, and more.
+Plugins are extensions that add new functionality to Plurima. They are injected at runtime and can provide custom views, commands, themes, and more.
 
 ## Manifest
 
@@ -52,5 +52,6 @@ Plugins can declare custom themes via the `themes` array in the manifest. A plug
 | `id` | string | Unique identifier for the theme within the plugin |
 | `name` | string | Display name shown to users |
 | `path` | string | Path to the CSS file |
+| `variants` | array | List of theme variants (e.g., `["dark", "light"]`) |
 
 See [Themes](./themes) for more details.

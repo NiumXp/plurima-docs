@@ -1,10 +1,10 @@
 # Plugins
 
-Plugins são extensões que adicionam novas funcionalidades ao Plurima. Eles são injetados em tempo de execução e podem fornecer views personalizadas, temas e mais.
+Plugins são extensões que adicionam novas funcionalidades ao Plurima. Eles são injetados em tempo de execução e podem fornecer views personalizadas, comandos, temas e mais.
 
 ## Manifest
 
-Todo plugin requer um arquivo `manifest.json` na pasta raiz contendo metadados e declarações de recursos.
+Todo plugin requer um arquivo `manifest.json` na pasta raiz do plugin contendo metadados e declarações de recursos.
 
 ### Campos Obrigatórios
 
@@ -52,5 +52,6 @@ Plugins podem declarar temas personalizados através do array `themes` no manife
 | `id` | string | Identificador único para o tema dentro do plugin |
 | `name` | string | Nome de exibição mostrado aos usuários |
 | `path` | string | Caminho para o arquivo CSS |
+| `variants` | array (opcional) | Lista de variantes do tema (ex: `["dark", "light", "highcontrast"]`) |
 
 Veja [Temas](./themes) para mais detalhes.
